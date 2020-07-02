@@ -27,14 +27,16 @@ Click on "Analyze Data" to get back to main Galaxy view.
 
     * Tool: Visualize data -> Scatterplot. Choose PC1 and PC2, then PC1 and PC3
 
+    b. Prepate PCA output for use with GEMMA. Decide on number N of principal components to use and cut N+1 columns from the file (pca_for_gemma.txt)
 
-    b. Association between phenotype and population structure.   For this tutorial, we will assess the association visually, using a scatterplot of the phenotype against  PC1 or PC2. 
+
+    c. Association between phenotype and population structure.   For this tutorial, we will assess the association visually, using a scatterplot of the phenotype against  PC1 or PC2. 
 
 4. Running GWAS model
 
     a. Compute kinship (relatedness) matrix
 
-    b. Run MLM 
+    b. Run MLM . 
 
 5. Evaluation of results
 
