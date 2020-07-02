@@ -2,13 +2,14 @@
 
 1. Data import
 
-    a. Genotype data:     Get test genotype data from Galaxy data libraries as follows: 
-Navigate to **Data Libraries -> Test Dataset -> GEMMA** 
+    a. Genotype data:  The test genotype data is already in Galaxy data libraries. You can get it as follows: 
+
+    Navigate to **Data Libraries -> Test Dataset -> GEMMA** .
 Select 3 files starting "data500-pruned" (extensions bed, bim, and fam). 
-After selecting, Click on "Export to History", as Datasets. 
+After selecting, click on "Export to History - > as Datasets". 
 Click on "Analyze Data" to get back to main Galaxy view.
 
-    b. Phenotype data:   Upload the test phenotype data from your machine. (We will share the test pheno data by email or using this repository (link))
+    b. Phenotype data:   Upload the test phenotype data from your machine. (We will share the test phenotype data by email or using this repository (link))
 
 2. Data preparation
 
