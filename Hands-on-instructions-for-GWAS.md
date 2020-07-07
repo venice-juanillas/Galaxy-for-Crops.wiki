@@ -1,23 +1,25 @@
 # GWAS hands-on
 
-1. Data import
+## 1. Data import
 
-    a. Genotype data:  The test genotype data is already in Galaxy data libraries. You can get it as follows: 
+#### Genotype data
+The test genotype data is already in Galaxy data libraries. You can get it as follows: 
 
-    Navigate to **Data Libraries -> Test Dataset -> GEMMA** .
+Navigate to **Data Libraries -> Test Dataset -> GEMMA** .
 Select 3 files starting "data500-pruned" (extensions bed, bim, and fam). 
 After selecting, click on "Export to History - > as Datasets". 
 Click on "Analyze Data" to get back to main Galaxy view.
 
-    b. Phenotype data:   Upload the test phenotype data from your machine. (We will share the test phenotype data by email or using this repository (link))
+#### Phenotype data 
+Upload the test phenotype data from your machine. (We will share the test phenotype data by email or using this repository (link))
 
-2. Data preparation
+## 2. Data preparation
 
     a. Subsetting and filtering  ( TODO )
 
     b. Linkage disequilibrium (LD) pruning  (TODO)
 
-3. Pre-GWAS analyses
+## 3. Pre-GWAS analyses
 
     a. Assessment of population structure using Principal Components Analysis (PCA). 
 
@@ -32,13 +34,13 @@ Click on "Analyze Data" to get back to main Galaxy view.
 
     c. Association between phenotype and population structure.   For this tutorial, we will assess the association visually, using a scatterplot of the phenotype against  PC1 or PC2. 
 
-4. Running GWAS model
+## 4. Running GWAS model
 
     a. Compute kinship (relatedness) matrix
 
     b. Run MLM . 
 
-5. Evaluation of results
+## 5. Evaluation of results
 
     a. Manhattan plot
 
@@ -46,7 +48,7 @@ Click on "Analyze Data" to get back to main Galaxy view.
     
     c. Proportion of variance explained, check for convergence issues (See association log file).
 
-6. Zoom in on peaks
+## 6. Zoom in on peaks
 
     a. Regional Manhattan plot
 
