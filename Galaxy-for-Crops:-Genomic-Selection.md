@@ -27,26 +27,29 @@
 
 ### Getting the Data
 
-a. Go to **Shared Data**-> **Data Libraries**-> **Test Dataset**-> **Genomic Selection**-> **BLUE/BLUP** 
+**a. Go to Shared Data-> Data Libraries-> Test Dataset-> Genomic Selection-> BLUE/BLUP **
 
 ![Shared_data](https://github.com/venice-juanillas/Galaxy-for-Crops/blob/master/training%20materials/GS/images/1.png)
 
 
 ![datalib](https://github.com/venice-juanillas/Galaxy-for-Crops/blob/master/training%20materials/GS/images/2.png)
 
+
 ![GSdir](https://github.com/venice-juanillas/Galaxy-for-Crops/blob/master/training%20materials/GS/images/3.png)
+
 
 ![blue-blup](https://github.com/venice-juanillas/Galaxy-for-Crops/blob/master/training%20materials/GS/images/4.png)
 
-b. Select “Phenotype_BLUP_BLUE-demo.tab”
+
+**b. Select “Phenotype_BLUP_BLUE-demo.tab”**
 
 ![dataimport](https://github.com/venice-juanillas/Galaxy-for-Crops/blob/master/training%20materials/GS/images/blueblup_data_import.png)
 
-c. Import to History.
+**c. Import to History.**
 
 ![to_history](https://github.com/venice-juanillas/Galaxy-for-Crops/blob/master/training%20materials/GS/images/import_to_history.png)
 
-d. Click Green pop-up to start analyzing it.
+**d. Click Green pop-up to start analyzing it.**
 
 ![hist](https://github.com/venice-juanillas/Galaxy-for-Crops/blob/master/training%20materials/GS/images/start_analyze.png)
 
