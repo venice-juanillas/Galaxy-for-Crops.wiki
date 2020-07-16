@@ -27,7 +27,7 @@
 
 ### Getting the Data
 
-**a. Go to Shared Data-> Data Libraries-> Test Dataset-> Genomic Selection-> BLUE/BLUP **
+**a. Go to Shared Data. Data Libraries . Test Dataset. Genomic Selection. BLUE/BLUP **
 
 ![Shared_data](https://github.com/venice-juanillas/Galaxy-for-Crops/blob/master/training%20materials/GS/images/1.png)
 
