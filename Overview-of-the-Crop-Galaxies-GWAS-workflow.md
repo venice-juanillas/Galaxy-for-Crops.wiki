@@ -1,11 +1,11 @@
-# GWAS hands-on
+# Quick overview of the GWAS workflow
 
 ## 1. Data import
 
 #### Genotype data
 The test genotype data is already in Galaxy data libraries. You can get it as follows: 
 
-Navigate to **Data Libraries -> Test Dataset -> GEMMA** .
+Navigate to **Shared Data -> Data Libraries -> Test Dataset -> GEMMA** .
 Select 3 files starting "data500-pruned" (extensions bed, bim, and fam). 
 After selecting, click on "Export to History - > as Datasets". 
 Click on "Analyze Data" to get back to main Galaxy view.
@@ -29,16 +29,15 @@ a. **Assessment of population structure using Principal Components Analysis (PCA
 
     * Tool: Compute PCA
 
-After computing PCA, we need to *convert PCA output to tabular* using **Text Manipulation -> Convert delimiters to TAB**.      
+One can make a PCA plot by using the visualization plugin
 
-(*Note*: for this to work, PCA output should be recognized as text. 
-
-    * Tool: Visualize data -> Scatterplot. Choose PC1 and PC2, then PC1 and PC3
+    * Tool: Visualize data -> ndv Scatterplot. Choose PC1 and PC2, then PC1 and PC3
 
 b. **Prepate PCA output for use with GEMMA**. Decide on number N of principal components to use and cut N+1 columns from the file (pca_for_gemma.txt)
 
 
-c. You may want to **check association between phenotype and population structure** to anticipate how badly the p-values would be inflated if you don't correct for population structure.   For this tutorial, we will assess the association visually, using a scatterplot of the phenotype against  PC1 or PC2. 
+c. You may want to **check association between phenotype and population structure** to anticipate how badly the p-values would be inflated if you don't correct for population structure.   Assess the association visually, using a scatterplot of the phenotype against  PC1 or PC2. 
+
 
 ## 4. Running GWAS model
 
@@ -62,9 +61,7 @@ b. Proportion of variance explained, check for convergence issues (See associati
 
 ## 6. Zoom in on peaks
 
-a. (LD based SNP clumping)
-
-a. (Regional Manhattan plot)
+a. LD based clumping
 
 
 
