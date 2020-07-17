@@ -23,47 +23,147 @@
 * Best Linear Unbiased Prediction (BLUP)
 * Estimation of random effects
 
-![blue/blup](https://github.com/venice-juanillas/Galaxy-for-Crops/blob/master/training%20materials/GS/images/2020-07-15%2009_24_52-.png)
-
 ### Getting the Data
 
 **a. Go to Shared Data. Data Libraries . Test Dataset. Genomic Selection. BLUE/BLUP **
 
-![Shared_data](https://github.com/venice-juanillas/Galaxy-for-Crops/blob/master/training%20materials/GS/images/1.png)
+ ![datalib](https://github.com/venice-juanillas/Galaxy-for-Crops/blob/master/training%20materials/GS/images/getting%20datasets/datalib.png)
 
+ ![test-dataset](https://github.com/venice-juanillas/Galaxy-for-Crops/blob/master/training%20materials/GS/images/blue-blup/2.png)
 
-![datalib](https://github.com/venice-juanillas/Galaxy-for-Crops/blob/master/training%20materials/GS/images/2.png)
+ ![dataset](https://github.com/venice-juanillas/Galaxy-for-Crops/blob/master/training%20materials/GS/images/blue-blup/3.png)
 
-
-![GSdir](https://github.com/venice-juanillas/Galaxy-for-Crops/blob/master/training%20materials/GS/images/3.png)
-
-
-![blue-blup](https://github.com/venice-juanillas/Galaxy-for-Crops/blob/master/training%20materials/GS/images/4.png)
-
+ ![import](https://github.com/venice-juanillas/Galaxy-for-Crops/blob/master/training%20materials/GS/images/blue-blup/4.png)
 
 **b. Select “Phenotype_BLUP_BLUE-demo.tab”**
 
-![dataimport](https://github.com/venice-juanillas/Galaxy-for-Crops/blob/master/training%20materials/GS/images/blueblup_data_import.png)
+ ![to_hist](https://github.com/venice-juanillas/Galaxy-for-Crops/blob/master/training%20materials/GS/images/blue-blup/blueblup_data_import.png)
 
 **c. Import to History.**
 
-![to_history](https://github.com/venice-juanillas/Galaxy-for-Crops/blob/master/training%20materials/GS/images/import_to_history.png)
+ ![](https://github.com/venice-juanillas/Galaxy-for-Crops/blob/master/training%20materials/GS/images/getting%20datasets/import_to_history.png)
 
 **d. Click Green pop-up to start analyzing it.**
 
-![hist](https://github.com/venice-juanillas/Galaxy-for-Crops/blob/master/training%20materials/GS/images/start_analyze.png)
+ ![](https://github.com/venice-juanillas/Galaxy-for-Crops/blob/master/training%20materials/GS/images/getting%20datasets/start_analyze.png)
+
+**e. Our test dataset should now be at the history panel.**
+
+![hist](https://github.com/venice-juanillas/Galaxy-for-Crops/blob/master/training%20materials/GS/images/blue-blup/5.png)
+
 
 ### Setting the tool Parameters
 
 * Go to **Tools**-> **EIB: Genomic Selection**->**BLUE/BLUP calculator**
 
-![tool-blue-blup](https://github.com/venice-juanillas/Galaxy-for-Crops/blob/master/training%20materials/GS/images/blue_blup_toolpanel.png)
+![blue-blup](https://github.com/venice-juanillas/Galaxy-for-Crops/blob/master/training%20materials/GS/images/blue-blup/7.png)
 
-![params](https://github.com/venice-juanillas/Galaxy-for-Crops/blob/master/training%20materials/GS/images/blue_blup_params.png)
+**Input File:**
 
+> * Encoded Data: **Phenotype_BLUP_BLUE-demo.tab**
 
+![input](https://github.com/venice-juanillas/Galaxy-for-Crops/blob/master/training%20materials/GS/images/blue-blup/input_file.png)
+
+**Other Parameters:**
+
+> * Design: **RCBD**
+
+> * Replication Column:  **Name of experiment**
+
+> * Genotype Column: **Sample Name in GBS**
+
+> * Y Column: **GY**
+
+> * Summarize by: **Management**
+
+> * Report BLUE or BLUP in Summary: **BLUE**
+
+**Output:**
+
+> The output file contains a tabular file with the calculated BLUEs/BLUPs.
+
+![output_1](https://github.com/venice-juanillas/Galaxy-for-Crops/blob/master/training%20materials/GS/images/blue-blup/out1.png)
+
+> And a summary file 
+
+![summary](https://github.com/venice-juanillas/Galaxy-for-Crops/blob/master/training%20materials/GS/images/blue-blup/out2.png)
 
 ## 2. GEBV Calculator
+
+### Getting the Data
+
+**a. Go to Shared Data. Data Libraries . Test Dataset. Genomic Selection. GEBV **
+
+**b. Select all dataset.**
+![1](https://github.com/venice-juanillas/Galaxy-for-Crops/blob/master/training%20materials/GS/images/GEBV/1.png)
+
+**c. Import to History.**
+
+![2](https://github.com/venice-juanillas/Galaxy-for-Crops/blob/master/training%20materials/GS/images/GEBV/2.png)
+
+**d. Start analyzing your data.**
+
+![3](https://github.com/venice-juanillas/Galaxy-for-Crops/blob/master/training%20materials/GS/images/GEBV/3.png)
+
+**e. Datasets should now be in the history panel.**
+
+![4](https://github.com/venice-juanillas/Galaxy-for-Crops/blob/master/training%20materials/GS/images/GEBV/4.png)
+
+### Setting the tool Parameters
+
+* Go to **Tools**-> **EIB: Genomic Selection**->**GEBV calculator**
+
+![9](https://github.com/venice-juanillas/Galaxy-for-Crops/blob/master/training%20materials/GS/images/GEBV/9.png)
+
+### Input Files:
+
+* a. Tabular file with the lines and their corresponding BLUEs/BLUPs.
+
+![input](https://github.com/venice-juanillas/Galaxy-for-Crops/blob/master/training%20materials/GS/images/GEBV/8.png)
+
+* b. The genotype file must have the markers as the column names.
+
+![genotype](https://github.com/venice-juanillas/Galaxy-for-Crops/blob/master/training%20materials/GS/images/GEBV/7.png)
+
+### Parameters:
+
+![10](https://github.com/venice-juanillas/Galaxy-for-Crops/blob/master/training%20materials/GS/images/GEBV/10.png)
+
+> * Input Phenotype File: **Phenotype_GEBV-10foldcrossvaldiation-demo.txt**
+
+> * Column Header Containing the Sample Names: **Sample Name in GBS Data**
+
+> * Column headers for phenotypes: **Manual selection of column headers**
+
+> * Column Header Containing the First Phenotype: **GY_blue**
+
+> * Column Header Containing the Last Phenotype: **GY_blue**
+
+> * Response type: **Gaussian**
+
+> * Incidence Matrix: **Genotype Matrix**
+
+> * Model: **Bayesian Ridge Regression**
+
+> * No Cross Validation
+
+### Output:
+
+> You will get a tabular file containing the **observed values** vs the **predicted values**.
+
+![no_crossvalidation](https://github.com/venice-juanillas/Galaxy-for-Crops/blob/master/training%20materials/GS/images/GEBV/11.png)
+
+* Running GEBV with 10-fold cross validation: 
+
+![kfold](https://github.com/venice-juanillas/Galaxy-for-Crops/blob/master/training%20materials/GS/images/GEBV/12.png)
+
+* Output with cross validation
+
+> The output will contain the randomization number and the correlation.
+
+![gebv_10fold](https://github.com/venice-juanillas/Galaxy-for-Crops/blob/master/training%20materials/GS/images/GEBV/13.png)
+
+Note that you can re-run the GEBV calculator on the same input files with varying models to see which model gives the best correlation. 
 
 ## 3. Cross Validation
 
