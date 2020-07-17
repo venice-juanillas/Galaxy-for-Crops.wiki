@@ -2,7 +2,7 @@
 
 ## What is Genomic Selection?
 
-## Why do we do Genomic Selection?
+
 
 ## What tools will we cover?
 1. BLUE/BLUP Calculator
