@@ -2,7 +2,7 @@
 
 ## What is Genomic Selection?
 
-**Genomic selection (GS) is a breeding technique used to select traits using genome-wide markers to get an estimate of the breeding values of individuals/breeding lines, known as genomic estimated breeding values (GEBVs). Breeders use GEBVs to select which parents among its breeding population make the best parents to make crosses to produce the trait of interest. **
+**Genomic selection (GS) is a breeding technique used to select traits using genome-wide markers to get an estimate of the breeding values of individuals/breeding lines, known as genomic estimated breeding values (GEBVs). Breeders use GEBVs to select which parents among its breeding population make the best parents to make crosses to produce the trait of interest.**
 
 Spindel J, Begum H, Akdemir D, Virk P, Collard B, et al. (2015) Genomic Selection and Association Mapping in Rice (Oryza sativa): Effect of Trait Genetic Architecture, Training Population Composition, Marker Number and Statistical Model on Accuracy of Rice Genomic Selection in Elite, Tropical Rice Breeding Lines. PLOS Genetics 11(2): e1004982. https://doi.org/10.1371/journal.pgen.1004982
 
@@ -13,7 +13,7 @@ Huang, M., Balimponya, E.G., Mgonja, E.M. et al. Use of genomic selection in bre
 2. GEBV Calculator
 3. Cross Validation
 
-# Note:
+# Important for this session:
 
 * Register to create an account in CropGalaxy.
 * Create a new history for each session.
@@ -29,7 +29,7 @@ Huang, M., Balimponya, E.G., Mgonja, E.M. et al. Use of genomic selection in bre
 
 ### Getting the Data
 
-**a. Go to Shared Data. Data Libraries . Test Dataset. Genomic Selection. BLUE/BLUP **
+**a. Go to Shared Data. Data Libraries . Test Dataset. Genomic Selection. BLUE/BLUP**
 
  ![datalib](https://github.com/venice-juanillas/Galaxy-for-Crops/blob/master/training%20materials/GS/images/getting%20datasets/datalib.png)
 
@@ -99,6 +99,7 @@ Huang, M., Balimponya, E.G., Mgonja, E.M. et al. Use of genomic selection in bre
 **a. Go to Shared Data. Data Libraries . Test Dataset. Genomic Selection. GEBV **
 
 **b. Select all dataset.**
+
 ![1](https://github.com/venice-juanillas/Galaxy-for-Crops/blob/master/training%20materials/GS/images/GEBV/1.png)
 
 **c. Import to History.**
@@ -168,8 +169,4 @@ Huang, M., Balimponya, E.G., Mgonja, E.M. et al. Use of genomic selection in bre
 ![gebv_10fold](https://github.com/venice-juanillas/Galaxy-for-Crops/blob/master/training%20materials/GS/images/GEBV/13.png)
 
 Note that you can re-run the GEBV calculator on the same input files with varying models to see which model gives the best correlation. 
-
-## 3. Cross Validation
-
-
 
