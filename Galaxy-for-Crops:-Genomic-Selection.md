@@ -2,7 +2,7 @@
 
 ## What is Genomic Selection?
 
-Genomic selection (GS) is a breeding technique used to select traits using genome-wide markers to get an estimate of the breeding values of individuals/breeding lines. 
+**Genomic selection (GS) is a breeding technique used to select traits using genome-wide markers to get an estimate of the breeding values of individuals/breeding lines, known as genomic estimated breeding values (GEBVs). Breeders use GEBVs to select which parents among its breeding population make the best parents to make crosses to produce the trait of interest. **
 
 Spindel J, Begum H, Akdemir D, Virk P, Collard B, et al. (2015) Genomic Selection and Association Mapping in Rice (Oryza sativa): Effect of Trait Genetic Architecture, Training Population Composition, Marker Number and Statistical Model on Accuracy of Rice Genomic Selection in Elite, Tropical Rice Breeding Lines. PLOS Genetics 11(2): e1004982. https://doi.org/10.1371/journal.pgen.1004982
 
