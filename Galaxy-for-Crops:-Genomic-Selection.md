@@ -2,7 +2,11 @@
 
 ## What is Genomic Selection?
 
+Genomic selection (GS) is a breeding technique used to select traits using genome-wide markers to get an estimate of the breeding values of individuals/breeding lines. 
 
+Spindel J, Begum H, Akdemir D, Virk P, Collard B, et al. (2015) Genomic Selection and Association Mapping in Rice (Oryza sativa): Effect of Trait Genetic Architecture, Training Population Composition, Marker Number and Statistical Model on Accuracy of Rice Genomic Selection in Elite, Tropical Rice Breeding Lines. PLOS Genetics 11(2): e1004982. https://doi.org/10.1371/journal.pgen.1004982
+
+Huang, M., Balimponya, E.G., Mgonja, E.M. et al. Use of genomic selection in breeding rice (Oryza sativa L.) for resistance to rice blast (Magnaporthe oryzae). Mol Breeding 39, 114 (2019). https://doi.org/10.1007/s11032-019-1023-2
 
 ## What tools will we cover?
 1. BLUE/BLUP Calculator
