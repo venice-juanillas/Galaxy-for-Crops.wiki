@@ -37,10 +37,10 @@ Our Galaxy workflow includes the following steps:
 
 For this tutorial, we will use a subset of 3,000 rice genomes dataset.
 
-We randomly selected 500 samples, then filtered and slightly LD-pruned
+We randomly selected 150 samples, then filtered and slightly LD-pruned
 the dataset.
 
-Resulting dataset is 500 samples \* 629,069 SNPs.
+Resulting dataset is 150 samples \* 629,069 SNPs.
 
 ## Get Genotype data from Data libraries
 
