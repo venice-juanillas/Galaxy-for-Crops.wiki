@@ -1,11 +1,11 @@
-GWAS in Crop Galaxies
+GWAS in CropGalaxy
 ================
 
 ## GWAS workflow overview
 
 We assume the reader has some background about GWAS.
 
-Our Galaxy workflow includes the following steps:
+Our CropGalaxy workflow includes the following steps:
 
   - Data preparation and preliminary analyses
       - LD pruning
@@ -21,7 +21,7 @@ Our Galaxy workflow includes the following steps:
   - Focusing on peaks
       - Peak identification and annotation via LD clumping
 
-# Getting data into Galaxy
+# Getting data into CropGalaxy
 
   - Upload from your computer (e.g. your phenotype data)
 
